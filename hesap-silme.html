@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Filiz — Hesap ve Veri Silme</title>
+<style>
+  :root { --bg:#fdf6f1; --card:#fffaf6; --ink:#3f2f36; --ink2:#7a6a70; --rose:#c9748a; --line:#eaddd6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height:1.65; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { text-align:center; padding: 24px 0 8px; }
+  .logo { width:56px; height:56px; border-radius:50%; margin:0 auto 14px;
+    background: radial-gradient(circle at 38% 34%, #f4c6b8, var(--rose)); box-shadow:0 6px 20px rgba(201,116,138,.35); }
+  h1 { font-size: 26px; margin: 6px 0 2px; }
+  .sub { color:var(--ink2); font-size:14px; margin:0; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 22px; margin-top:20px; }
+  h2 { font-size:20px; margin:2px 0 12px; }
+  p, li { font-size:14.5px; color:var(--ink); }
+  ol, ul { padding-left:20px; }
+  li { margin:4px 0; }
+  .note { background:#fbeee6; border-radius:12px; padding:12px 14px; font-size:13px; color:var(--ink2); margin-top:14px; }
+  footer { text-align:center; color:var(--ink2); font-size:12.5px; margin-top:30px; }
+  a { color:var(--rose); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" aria-hidden="true"></div>
+    <h1>Filiz — Hesap ve Veri Silme</h1>
+    <p class="sub">Uygulama: <strong>Filiz: Gebelik Takibi</strong> · Geliştirici: Furkan Alp Günay</p>
+  </header>
+
+  <section>
+    <h2>Hesabını uygulama içinden sil (önerilen)</h2>
+    <ol>
+      <li>Filiz uygulamasını aç ve hesabınla giriş yap.</li>
+      <li>Alt menüden <strong>Ayarlar</strong>'a git.</li>
+      <li><strong>Hesabımı sil</strong>'e dokun ve onayla.</li>
+    </ol>
+    <p>Bu işlem hesabını ve tüm verilerini <strong>kalıcı olarak, hemen</strong> siler. Geri alınamaz.</p>
+  </section>
+
+  <section>
+    <h2>E-posta ile silme talebi</h2>
+    <p>Uygulamaya erişemiyorsan, hesabınla ilişkili e-posta adresinden
+      <a href="mailto:furkanalpgunay41@gmail.com">furkanalpgunay41@gmail.com</a> adresine
+      "hesabımı silmek istiyorum" yazarak talep gönderebilirsin. Talebini <strong>en geç 30 gün içinde</strong> işleriz.</p>
+  </section>
+
+  <section>
+    <h2>Silinen veriler</h2>
+    <ul>
+      <li>Hesap bilgileri: e-posta adresi, ad</li>
+      <li>Gebelik verileri: son adet / tahmini doğum tarihi, hafta bilgisi</li>
+      <li>Notlar, anılar ve yüklediğin fotoğraflar</li>
+      <li>Profil tercihleri (tema vb.), onay (KVKK) kayıtları, abonelik kayıtları</li>
+    </ul>
+    <h2>Saklanan veriler ve süre</h2>
+    <p>Silme işleminden sonra kişisel verilerin kalıcı olarak silinir; yedeklerden de en geç
+      <strong>30 gün</strong> içinde kaldırılır. Yalnızca yasal olarak saklanması zorunlu kayıtlar
+      (ör. mevzuat gereği ödeme/fatura kayıtları) ilgili yasal süre boyunca tutulabilir; bu süre sonunda silinir.</p>
+    <div class="note">Gizlilik ve KVKK detayları için:
+      <a href="https://furkanalp41.github.io/filiz-legal/">Filiz Yasal Bilgilendirme</a>.</div>
+  </section>
+
+  <footer>© Filiz · Furkan Alp Günay · furkanalpgunay41@gmail.com</footer>
+</div>
+</body>
+</html>
